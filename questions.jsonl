@@ -1,0 +1,40 @@
+{"id": 1, "question": "성적 장학금 신청 기준은 어떻게 되나요?", "answer": "평점 기준 및 신청 조건에 대한 설명", "route": "rag", "doc_ids": ["scholarship_1_3"]}
+{"id": 2, "question": "휴학은 최대 몇 학기까지 가능한가요?", "answer": "휴학 가능 기간 및 규정", "route": "rag", "doc_ids": ["academic_2_1"]}
+{"id": 3, "question": "등록금 분할 납부가 가능한가요?", "answer": "분납 제도 설명", "route": "rag", "doc_ids": ["tuition_4_2"]}
+{"id": 4, "question": "재수강 성적은 어떻게 반영되나요?", "answer": "재수강 성적 처리 규정", "route": "rag", "doc_ids": ["academic_3_11"]}
+{"id": 5, "question": "졸업학점은 총 몇 학점인가요?", "answer": "전공/교양 포함 졸업 요건", "route": "rag", "doc_ids": ["graduation_1_1"]}
+{"id": 6, "question": "학사경고는 어떤 기준으로 부여되나요?", "answer": "학사 경고 기준 설명", "route": "rag", "doc_ids": ["academic_5_3"]}
+{"id": 7, "question": "전과 신청 자격은 어떻게 되나요?", "answer": "전과 신청 조건", "route": "rag", "doc_ids": ["major_2_4"]}
+{"id": 8, "question": "복수전공은 언제 신청할 수 있나요?", "answer": "복수전공 신청 일정", "route": "rag", "doc_ids": ["major_3_2"]}
+{"id": 9, "question": "교직과정 신청 조건은 어떻게 되나요?", "answer": "교직과정 신청 요건", "route": "rag", "doc_ids": ["teacher_1_3"]}
+{"id": 10, "question": "장학금 선발 우선순위는 무엇인가요?", "answer": "선발 기준 설명", "route": "rag", "doc_ids": ["scholarship_5_2"]}
+{"id": 11, "question": "학점 인정은 최대 몇 학점까지 가능한가요?", "answer": "학점 인정 범위 규정", "route": "rag", "doc_ids": ["credits_1_6"]}
+{"id": 12, "question": "수강신청 정정 기간은 언제인가요?", "answer": "정정 기간 안내", "route": "rag", "doc_ids": ["academic_8_1"]}
+{"id": 13, "question": "성적 이의신청은 어떻게 하나요?", "answer": "성적 이의 처리 절차", "route": "rag", "doc_ids": ["academic_9_3"]}
+{"id": 14, "question": "졸업유예 조건은 어떻게 되나요?", "answer": "졸업유예 제도 규정", "route": "rag", "doc_ids": ["graduation_4_2"]}
+{"id": 15, "question": "제주대 근처에서 지금 영업 중인 카페 알려줘.", "answer": "카카오맵 장소 검색 결과", "route": "mcp", "doc_ids": []}
+{"id": 16, "question": "정문에서 가장 가까운 편의점이 어디야?", "answer": "카카오맵 장소 검색 결과", "route": "mcp", "doc_ids": []}
+{"id": 17, "question": "AI공학관 주변에서 공부하기 좋은 카페 추천해줘.", "answer": "카카오맵 장소 검색 결과", "route": "mcp", "doc_ids": []}
+{"id": 18, "question": "지금 제주대에서 시청 방향 가는 버스 언제 와?", "answer": "버스 도착 정보", "route": "mcp", "doc_ids": []}
+{"id": 19, "question": "기숙사에서 정문까지 가는 버스 지금 어디쯤 왔어?", "answer": "버스 실시간 위치", "route": "mcp", "doc_ids": []}
+{"id": 20, "question": "중앙도서관 근처에서 밥 먹기 좋은 곳 추천해줘.", "answer": "카카오맵 장소 검색 결과", "route": "mcp", "doc_ids": []}
+{"id": 21, "question": "정문 근처 카페들 중에서 지금 사람이 적은 곳 있어?", "answer": "카카오맵 혼잡도 기반 추천", "route": "mcp", "doc_ids": []}
+{"id": 22, "question": "약학대학에서 가장 가까운 버스정류장 이름 뭐야?", "answer": "카카오맵 주변 정류장 검색", "route": "mcp", "doc_ids": []}
+{"id": 23, "question": "사범대에서 고양이 카페 가고 싶은데 어디가 제일 가까워?", "answer": "카카오맵 장소 검색", "route": "mcp", "doc_ids": []}
+{"id": 24, "question": "지금 AI공학관에서 출발하면 720 버스 바로 탈 수 있어?", "answer": "버스 ETA 정보", "route": "mcp", "doc_ids": []}
+{"id": 25, "question": "장학금 신청서 제출해야 하는데, 본관까지 버스타면 지금 몇 분 걸려?", "answer": "장학금 규정 + 버스 ETA", "route": "both", "doc_ids": ["scholarship_1_3"]}
+{"id": 26, "question": "수강정정 기간이라 확인하러 가야 하는데, 정문에서 가까운 행정실 위치 알려주고 지금 거기까지 버스 몇 분 걸려?", "answer": "정정 일정 + 카카오맵 위치 + 버스 ETA", "route": "both", "doc_ids": ["academic_8_1"]}
+{"id": 27, "question": "휴학 절차 확인하러 가려는데 학생지원센터가 어디인지 알려주고 근처 카페도 추천해줘.", "answer": "휴학 정보 + 카카오맵 장소 추천", "route": "both", "doc_ids": ["academic_2_1"]}
+{"id": 28, "question": "교직과정 신청 마감인데, 신청하고 바로 102동 가고 싶은데 주변에 카페 어디 있어?", "answer": "교직과정 정보 + 카카오맵 카페 추천", "route": "both", "doc_ids": ["teacher_1_3"]}
+{"id": 29, "question": "졸업학점 확인하러 도서관 가는데, 근처 카페 추천해주고 지금 버스 언제 와?", "answer": "졸업요건 + 카페 추천 + 버스 ETA", "route": "both", "doc_ids": ["graduation_1_1"]}
+{"id": 30, "question": "전과 신청하려고 행정실 가야 하는데, 근처에 앉아서 기다릴 카페 추천해줘.", "answer": "전과 규정 + 카페 추천", "route": "both", "doc_ids": ["major_2_4"]}
+{"id": 31, "question": "재수강 규정 다시 보고 기숙사에서 본관 가려는데 버스 언제 와?", "answer": "재수강 규정 + 버스 ETA", "route": "both", "doc_ids": ["academic_3_11"]}
+{"id": 32, "question": "근로장학 신청 알아보려고 학생지원센터 갈 건데, 근처 점심 먹기 좋은 곳 추천해줘.", "answer": "장학 정보 + 카카오맵 식당 추천", "route": "both", "doc_ids": ["scholarship_5_2"]}
+{"id": 33, "question": "성적 이의신청 관련해서 본관 가야 하는데, 지금 AI공학관에서 버스 몇 분 후에 와?", "answer": "성적 이의신청 규정 + 버스 ETA", "route": "both", "doc_ids": ["academic_9_3"]}
+{"id": 34, "question": "학점 인정 규정 확인하고 강의동 갈 건데, 주변 카페 어디 있어?", "answer": "학점 인정 정보 + 카페 추천", "route": "both", "doc_ids": ["credits_1_6"]}
+{"id": 35, "question": "제주대 총장님 생일이 언제야?", "answer": "정보 없음", "route": "none", "doc_ids": []}
+{"id": 36, "question": "공대 앞 은행나무가 몇 그루 있어?", "answer": "정보 없음", "route": "none", "doc_ids": []}
+{"id": 37, "question": "제주대 캠퍼스 고양이 이름이 뭐야?", "answer": "정보 없음", "route": "none", "doc_ids": []}
+{"id": 38, "question": "조교님 개인 면담 가능한 시간 언제야?", "answer": "정보 없음", "route": "none", "doc_ids": []}
+{"id": 39, "question": "AI융합대학 건물에서 몇 명 모이면 와이파이가 느려져?", "answer": "정보 없음", "route": "none", "doc_ids": []}
+{"id": 40, "question": "제주대 풋살장에서 축구 잘하는 사람은 누구야?", "answer": "정보 없음", "route": "none", "doc_ids": []}

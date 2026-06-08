@@ -1,0 +1,176 @@
+{"text": "안녕 ㅎㅎ", "label": "NO_TOOL"}
+{"text": "안녕하세요", "label": "NO_TOOL"}
+{"text": "하이 챗봇", "label": "NO_TOOL"}
+{"text": "헬로우", "label": "NO_TOOL"}
+{"text": "오늘 학식 뭐야?", "label": "NO_TOOL"}
+{"text": "오늘 점심 뭐 나와?", "label": "NO_TOOL"}
+{"text": "오늘 저녁 메뉴 알려줘", "label": "NO_TOOL"}
+{"text": "이번 주 학식 메뉴표 어디 있어?", "label": "NO_TOOL"}
+{"text": "인공지능학과 위치 알려줘", "label": "NO_TOOL"}
+{"text": "공과대학 건물 어디야?", "label": "NO_TOOL"}
+{"text": "제주대 도서관 위치 알려줘", "label": "NO_TOOL"}
+{"text": "도서관 운영 시간 알려줘", "label": "NO_TOOL"}
+{"text": "중앙도서관 몇 시까지 해?", "label": "NO_TOOL"}
+{"text": "기숙사 신청 어떻게 해?", "label": "NO_TOOL"}
+{"text": "기숙사 신청 기간 알려줘", "label": "NO_TOOL"}
+{"text": "장학금 신청 방법 알려줘", "label": "NO_TOOL"}
+{"text": "장학금 종류 뭐 있어?", "label": "NO_TOOL"}
+{"text": "수강신청 언제 시작해?", "label": "NO_TOOL"}
+{"text": "수강신청 기간 알려줘", "label": "NO_TOOL"}
+{"text": "시험 기간 언제야?", "label": "NO_TOOL"}
+{"text": "기말고사 일정 알려줘", "label": "NO_TOOL"}
+{"text": "오늘 날씨 어때?", "label": "NO_TOOL"}
+{"text": "제주도 날씨 알려줘", "label": "NO_TOOL"}
+{"text": "제주공항에서 학교까지 어떻게 가?", "label": "NO_TOOL"}
+{"text": "버스 말고 택시로 가는 법 알려줘", "label": "NO_TOOL"}
+{"text": "동아리 모집 정보 알려줘", "label": "NO_TOOL"}
+{"text": "동아리 신청 어떻게 해?", "label": "NO_TOOL"}
+{"text": "학교 대표 전화번호 알려줘", "label": "NO_TOOL"}
+{"text": "교무처 연락처 알려줘", "label": "NO_TOOL"}
+{"text": "학교 홈페이지 주소 알려줘", "label": "NO_TOOL"}
+{"text": "포털 사이트 링크 줘", "label": "NO_TOOL"}
+{"text": "캠퍼스 지도 어디서 볼 수 있어?", "label": "NO_TOOL"}
+{"text": "교내 지도 알려줘", "label": "NO_TOOL"}
+{"text": "주차장 위치 알려줘", "label": "NO_TOOL"}
+{"text": "어디에 차 주차할 수 있어?", "label": "NO_TOOL"}
+{"text": "편의점 어디 있어?", "label": "NO_TOOL"}
+{"text": "매점 어디 있나요?", "label": "NO_TOOL"}
+{"text": "도서관 좌석 예약 어떻게 해?", "label": "NO_TOOL"}
+{"text": "열람실 자리 어떻게 예약해?", "label": "NO_TOOL"}
+{"text": "제주대 언제 생겼어?", "label": "NO_TOOL"}
+{"text": "제주대학교 역사 알려줘", "label": "NO_TOOL"}
+{"text": "교수님 이메일 찾고 싶어", "label": "NO_TOOL"}
+{"text": "졸업 요건 알려줘", "label": "NO_TOOL"}
+{"text": "복수전공 신청 방법 알려줘", "label": "NO_TOOL"}
+{"text": "휴학 신청 어떻게 해?", "label": "NO_TOOL"}
+{"text": "복학 절차 알려줘", "label": "NO_TOOL"}
+{"text": "강의 평가 언제까지야?", "label": "NO_TOOL"}
+{"text": "LMS 접속 방법 알려줘", "label": "NO_TOOL"}
+{"text": "팀플 강의실 어디야?", "label": "NO_TOOL"}
+{"text": "체육관 위치 알려줘", "label": "NO_TOOL"}
+{"text": "A 버스 몇분 남았어?", "label": "bus.next_a"}
+{"text": "a 버스 몇분 남앗어", "label": "bus.next_a"}
+{"text": "a버스 몇 분 후에 와?", "label": "bus.next_a"}
+{"text": "A코스 버스 몇분 남았어?", "label": "bus.next_a"}
+{"text": "A코스 셔틀 몇 분 뒤 도착해?", "label": "bus.next_a"}
+{"text": "정문에서 A버스 몇분 남았어?", "label": "bus.next_a"}
+{"text": "정문 A코스 셔틀 시간 얼마나 남았어?", "label": "bus.next_a"}
+{"text": "A 버스 다음 차 몇분 뒤야?", "label": "bus.next_a"}
+{"text": "A버스 곧 와? 얼마나 남았어?", "label": "bus.next_a"}
+{"text": "A코스 셔틀 다음 버스 몇분 남았어?", "label": "bus.next_a"}
+{"text": "정문 기준 A코스 다음 셔틀 시간 알려줘", "label": "bus.next_a"}
+{"text": "지금 A버스 타려면 몇분 기다려야 해?", "label": "bus.next_a"}
+{"text": "A 코스 다음 셔틀 언제 와?", "label": "bus.next_a"}
+{"text": "A 코스 버스 시간 얼마나 남았지?", "label": "bus.next_a"}
+{"text": "정문 A코스 셔틀 곧 오냐?", "label": "bus.next_a"}
+{"text": "A코스 셔틀 지금 오고 있어?", "label": "bus.next_a"}
+{"text": "A코스 셔틀 지금 탈 수 있어?", "label": "bus.next_a"}
+{"text": "정문 출발 A코스 셔틀 몇분 뒤야?", "label": "bus.next_a"}
+{"text": "A코스 셔틀 다음 차까지 남은 시간 알려줘", "label": "bus.next_a"}
+{"text": "지금 시각 기준 A버스 몇 분 남음?", "label": "bus.next_a"}
+{"text": "A코스 다음 차 도착까지 얼마나 남았어?", "label": "bus.next_a"}
+{"text": "A버스 지금 바로 출발해?", "label": "bus.next_a"}
+{"text": "A버스 지금 출발이야 아니면 좀 남았어?", "label": "bus.next_a"}
+{"text": "A코스 다음 출발까지 시간 얼마나 남았어?", "label": "bus.next_a"}
+{"text": "A코스 셔틀 다음 버스 도착 예정 시간 알려줘", "label": "bus.next_a"}
+{"text": "A코스 버스 곧 출발하냐?", "label": "bus.next_a"}
+{"text": "정문 A버스 다음 차 도착 시간 얼마나 남았어?", "label": "bus.next_a"}
+{"text": "A코스 셔틀 다음차 언제쯤 와?", "label": "bus.next_a"}
+{"text": "A버스 지금 달리고 있어? 몇분뒤에 도착해?", "label": "bus.next_a"}
+{"text": "A버스 기다려야 하는 시간 알려줘", "label": "bus.next_a"}
+{"text": "B 버스 몇분 남았어?", "label": "bus.next_b"}
+{"text": "b 버스 몇분 남앗어", "label": "bus.next_b"}
+{"text": "b버스 몇 분 후에 와?", "label": "bus.next_b"}
+{"text": "B코스 버스 몇분 남았어?", "label": "bus.next_b"}
+{"text": "B코스 셔틀 몇 분 뒤 도착해?", "label": "bus.next_b"}
+{"text": "정문에서 B버스 몇분 남았어?", "label": "bus.next_b"}
+{"text": "정문 B코스 셔틀 시간 얼마나 남았어?", "label": "bus.next_b"}
+{"text": "B 버스 다음 차 몇분 뒤야?", "label": "bus.next_b"}
+{"text": "B버스 곧 와? 얼마나 남았어?", "label": "bus.next_b"}
+{"text": "B코스 셔틀 다음 버스 몇분 남았어?", "label": "bus.next_b"}
+{"text": "정문 기준 B코스 다음 셔틀 시간 알려줘", "label": "bus.next_b"}
+{"text": "지금 B버스 타려면 몇분 기다려야 해?", "label": "bus.next_b"}
+{"text": "B 코스 다음 셔틀 언제 와?", "label": "bus.next_b"}
+{"text": "B 코스 버스 시간 얼마나 남았지?", "label": "bus.next_b"}
+{"text": "정문 B코스 셔틀 곧 오냐?", "label": "bus.next_b"}
+{"text": "B코스 셔틀 지금 오고 있어?", "label": "bus.next_b"}
+{"text": "B코스 셔틀 지금 탈 수 있어?", "label": "bus.next_b"}
+{"text": "정문 출발 B코스 셔틀 몇분 뒤야?", "label": "bus.next_b"}
+{"text": "B코스 셔틀 다음 차까지 남은 시간 알려줘", "label": "bus.next_b"}
+{"text": "지금 시각 기준 B버스 몇 분 남음?", "label": "bus.next_b"}
+{"text": "B코스 다음 차 도착까지 얼마나 남았어?", "label": "bus.next_b"}
+{"text": "B버스 지금 바로 출발해?", "label": "bus.next_b"}
+{"text": "B버스 지금 출발이야 아니면 좀 남았어?", "label": "bus.next_b"}
+{"text": "B코스 다음 출발까지 시간 얼마나 남았어?", "label": "bus.next_b"}
+{"text": "B코스 셔틀 다음 버스 도착 예정 시간 알려줘", "label": "bus.next_b"}
+{"text": "B코스 버스 곧 출발하냐?", "label": "bus.next_b"}
+{"text": "정문 B버스 다음 차 도착 시간 얼마나 남았어?", "label": "bus.next_b"}
+{"text": "B코스 셔틀 다음차 언제쯤 와?", "label": "bus.next_b"}
+{"text": "B버스 지금 달리고 있어? 몇분뒤에 도착해?", "label": "bus.next_b"}
+{"text": "B버스 기다려야 하는 시간 알려줘", "label": "bus.next_b"}
+{"text": "A 버스 시간표 알려줘", "label": "bus.table_a"}
+{"text": "A버스 시간표 좀", "label": "bus.table_a"}
+{"text": "A코스 셔틀 시간표 보여줘", "label": "bus.table_a"}
+{"text": "A 코스 셔틀버스 시간표", "label": "bus.table_a"}
+{"text": "A코스 전체 시간표 보여줘", "label": "bus.table_a"}
+{"text": "A코스 버스 운행표 보여줘", "label": "bus.table_a"}
+{"text": "정문에서 출발하는 A코스 시간표 알려줘", "label": "bus.table_a"}
+{"text": "A코스 셔틀 운행 시간표", "label": "bus.table_a"}
+{"text": "A코스 버스 오늘 시간표", "label": "bus.table_a"}
+{"text": "A코스 평일 시간표 알려줘", "label": "bus.table_a"}
+{"text": "A버스 첫차부터 막차까지 시간표", "label": "bus.table_a"}
+{"text": "A코스 정문 기준 시간표", "label": "bus.table_a"}
+{"text": "A코스 정문에서 교양동까지 시간표 보여줘", "label": "bus.table_a"}
+{"text": "A코스 셔틀 전체 시간표 문자로 보여줘", "label": "bus.table_a"}
+{"text": "정문 A코스 시간표 텍스트로 보여줘", "label": "bus.table_a"}
+{"text": "A코스 노선 시간표 알려줘", "label": "bus.table_a"}
+{"text": "A코스 셔틀 버스 시간표 좀 보여줄래?", "label": "bus.table_a"}
+{"text": "정문 A코스 출발 시간 다 알려줘", "label": "bus.table_a"}
+{"text": "A코스 시각표 알려줘", "label": "bus.table_a"}
+{"text": "A코스 버스 타임테이블 보여줘", "label": "bus.table_a"}
+{"text": "A코스 운행 시간 어떻게 돼?", "label": "bus.table_a"}
+{"text": "A코스 오늘 운행 시간표 알려줘", "label": "bus.table_a"}
+{"text": "A코스 첫차 몇 시고 막차 몇 시야?", "label": "bus.table_a"}
+{"text": "A코스 오늘 첫차랑 막차 시간 알려줘", "label": "bus.table_a"}
+{"text": "A코스 셔틀 언제부터 언제까지 운행해?", "label": "bus.table_a"}
+{"text": "A버스 언제까지 운행해?", "label": "bus.table_a"}
+{"text": "A코스 셔틀 운행 종료 시간 알려줘", "label": "bus.table_a"}
+{"text": "A코스 버스 막차 시간 알려줘", "label": "bus.table_a"}
+{"text": "A코스 셔틀 첫차 시간 알려줘", "label": "bus.table_a"}
+{"text": "A코스 하루 전체 운행표 보고 싶어", "label": "bus.table_a"}
+{"text": "A코스 배차 간격이랑 시간표 알려줘", "label": "bus.table_a"}
+{"text": "A코스 셔틀 시간표 전체 정리해서 보여줘", "label": "bus.table_a"}
+{"text": "오늘 A코스 운행 스케줄 알려줘", "label": "bus.table_a"}
+{"text": "B 버스 시간표 알려줘", "label": "bus.table_b"}
+{"text": "B버스 시간표 좀", "label": "bus.table_b"}
+{"text": "B코스 셔틀 시간표 보여줘", "label": "bus.table_b"}
+{"text": "B 코스 셔틀버스 시간표", "label": "bus.table_b"}
+{"text": "B코스 전체 시간표 보여줘", "label": "bus.table_b"}
+{"text": "B코스 버스 운행표 보여줘", "label": "bus.table_b"}
+{"text": "정문에서 출발하는 B코스 시간표 알려줘", "label": "bus.table_b"}
+{"text": "B코스 셔틀 운행 시간표", "label": "bus.table_b"}
+{"text": "B코스 버스 오늘 시간표", "label": "bus.table_b"}
+{"text": "B코스 평일 시간표 알려줘", "label": "bus.table_b"}
+{"text": "B버스 첫차부터 막차까지 시간표", "label": "bus.table_b"}
+{"text": "B코스 정문 기준 시간표", "label": "bus.table_b"}
+{"text": "B코스 정문에서 본관까지 시간표 보여줘", "label": "bus.table_b"}
+{"text": "B코스 셔틀 전체 시간표 문자로 보여줘", "label": "bus.table_b"}
+{"text": "정문 B코스 시간표 텍스트로 보여줘", "label": "bus.table_b"}
+{"text": "B코스 노선 시간표 알려줘", "label": "bus.table_b"}
+{"text": "B코스 셔틀 버스 시간표 좀 보여줄래?", "label": "bus.table_b"}
+{"text": "정문 B코스 출발 시간 다 알려줘", "label": "bus.table_b"}
+{"text": "B코스 시각표 알려줘", "label": "bus.table_b"}
+{"text": "B코스 버스 타임테이블 보여줘", "label": "bus.table_b"}
+{"text": "B코스 운행 시간 어떻게 돼?", "label": "bus.table_b"}
+{"text": "B코스 오늘 운행 시간표 알려줘", "label": "bus.table_b"}
+{"text": "B코스 첫차 몇 시고 막차 몇 시야?", "label": "bus.table_b"}
+{"text": "B코스 오늘 첫차랑 막차 시간 알려줘", "label": "bus.table_b"}
+{"text": "B코스 셔틀 언제부터 언제까지 운행해?", "label": "bus.table_b"}
+{"text": "B버스 언제까지 운행해?", "label": "bus.table_b"}
+{"text": "B코스 셔틀 운행 종료 시간 알려줘", "label": "bus.table_b"}
+{"text": "B코스 버스 막차 시간 알려줘", "label": "bus.table_b"}
+{"text": "B코스 셔틀 첫차 시간 알려줘", "label": "bus.table_b"}
+{"text": "B코스 하루 전체 운행표 보고 싶어", "label": "bus.table_b"}
+{"text": "B코스 배차 간격이랑 시간표 알려줘", "label": "bus.table_b"}
+{"text": "B코스 셔틀 시간표 전체 정리해서 보여줘", "label": "bus.table_b"}
+{"text": "오늘 B코스 운행 스케줄 알려줘", "label": "bus.table_b"}
